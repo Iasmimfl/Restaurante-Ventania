@@ -1,0 +1,78 @@
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.chart-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-card h4 {
+    margin: 0 0 14px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.2px;
+}
+
+.chart-card.wide {
+    grid-column: 1 / -1;
+}
+
+.chart-box {
+    position: relative;
+    height: 260px;
+    flex: 1;
+}
+
+.chart-box canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* Cores contextuais para os cards de metrica (dashboard e financeiro) */
+.metric.metric-ok strong { color: var(--ok); }
+.metric.metric-warn strong { color: var(--warn); }
+.metric.metric-danger strong { color: var(--danger); }
+
+.metric.metric-ok { border-left: 4px solid var(--ok); }
+.metric.metric-warn { border-left: 4px solid var(--warn); }
+.metric.metric-danger { border-left: 4px solid var(--danger); }
+
+@media (max-width: 640px) {
+    .chart-box { height: 220px; }
+}
+
+
+.chart-box-weekly {
+    position: relative;
+    height: 180px; /* ajuste para 160px, 200px, etc. */
+}
+
+.chart-box-weekly canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+@media (max-width: 640px) {
+    .chart-box-weekly {
+        height: 150px;
+    }
+}.chart-box {
+    position: relative;
+    height: 260px;
+    width: 100%;
+}
+
+.chart-box canvas {
+    width: 100% !important;
+    height: 100% !important;
+}

@@ -1,0 +1,3 @@
+
+ALTER TABLE pedido
+    ADD COLUMN forma_pagamento VARCHAR(30) DEFAULT NULL;
